@@ -1,0 +1,10 @@
+.env*
+.DS_Store
+node_modules/
+*.log
+agents/
+research/
+configs/
+MORNING-REPORT*.md
+KEVIN-HANDOFF.md
+e2b-sandbox-mcp/
